@@ -1,0 +1,12 @@
+
+{
+    "name": "ExpenseTracker Personal Finance Manager",
+    "short_name": "ExpenseTracker",
+    "description": "A simple personal income and expense management application",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#eef2ff",
+    "theme_color": "#2563eb",
+    "icons": []
+}
